@@ -1,0 +1,204 @@
+openapi: 3.1.0
+info:
+  title: Task Management API
+  description: "User signup, login, and JWT-based authentication"
+  version: 1.0.0
+servers:
+  - url: http://localhost:8080
+    description: Generated server url
+paths:
+  /v1/admin/profile:
+    put:
+      tags:
+        - user-controller
+      operationId: adminUpdateUserProfile
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UserProfileRequestDto"
+        required: true
+      responses:
+        "201":
+          description: Created
+          content:
+            '*/*':
+              schema:
+                type: object
+    post:
+      tags:
+        - user-controller
+      operationId: getUserProfilesList
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UserProfileRequestDto"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+    delete:
+      tags:
+        - user-controller
+      operationId: adminDeleteUserProfile
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UserProfileRequestDto"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /v1/user/signup:
+    post:
+      tags:
+        - user-controller
+      operationId: signUp
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UserDto"
+        required: true
+      responses:
+        "201":
+          description: Created
+          content:
+            '*/*':
+              schema:
+                type: object
+  /v1/user/login:
+    post:
+      tags:
+        - user-controller
+      operationId: login
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LoginRequestDto"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /v1/user/profile:
+    get:
+      tags:
+        - user-controller
+      operationId: getUserProfile
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+    patch:
+      tags:
+        - user-controller
+      operationId: updateUserProfile
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UserProfileRequestDto"
+        required: true
+      responses:
+        "201":
+          description: Created
+          content:
+            '*/*':
+              schema:
+                type: object
+components:
+  schemas:
+    UserProfileRequestDto:
+      type: object
+      properties:
+        pageNumber:
+          type: integer
+          format: int32
+        pageSize:
+          type: integer
+          format: int32
+        sortDirection:
+          type: string
+        userId:
+          type: integer
+          minimum: 1
+        email:
+          type: string
+          minLength: 1
+          pattern: "^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,6}$"
+        role:
+          type: string
+        sortColumn:
+          type: string
+        userProfileSearchDto:
+          $ref: "#/components/schemas/UserProfileSearchDto"
+      required:
+        - email
+        - userId
+    UserProfileSearchDto:
+      type: object
+      properties:
+        username:
+          type: string
+        email:
+          type: string
+    UserDto:
+      type: object
+      properties:
+        username:
+          type: string
+          maxLength: 50
+          minLength: 3
+        email:
+          type: string
+          minLength: 1
+          pattern: "^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,6}$"
+        password:
+          type: string
+          maxLength: 2147483647
+          minLength: 6
+        confirmPassword:
+          type: string
+          maxLength: 2147483647
+          minLength: 6
+        role:
+          type: string
+          maxLength: 50
+          minLength: 3
+      required:
+        - confirmPassword
+        - email
+        - password
+        - username
+    LoginRequestDto:
+      type: object
+      properties:
+        username:
+          type: string
+          maxLength: 50
+          minLength: 3
+        password:
+          type: string
+          maxLength: 2147483647
+          minLength: 6
+      required:
+        - password
+        - username
