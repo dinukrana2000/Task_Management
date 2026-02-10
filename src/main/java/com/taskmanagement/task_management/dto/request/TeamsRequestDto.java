@@ -1,4 +1,4 @@
-package com.taskmanagement.task_management.dto;
+package com.taskmanagement.task_management.dto.request;
 
 import com.taskmanagement.task_management.validator.group.InsertValidator;
 import jakarta.validation.constraints.NotBlank;
@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @NoArgsConstructor
 @EqualsAndHashCode(callSuper = true)
-public class TeamsRequestDto extends CommonRequestDto{
+public class TeamsRequestDto extends CommonRequestDto {
 
     @NotBlank(message = "team name is mandatory",groups = {InsertValidator.class})
     @NotEmpty(message = "team name is mandatory",groups = {InsertValidator.class})

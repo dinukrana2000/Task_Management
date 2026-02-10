@@ -1,9 +1,10 @@
 package com.taskmanagement.task_management.mapper;
 
-import com.taskmanagement.task_management.dto.ProjectRequestDto;
-import com.taskmanagement.task_management.dto.TeamsRequestDto;
-import com.taskmanagement.task_management.dto.UserDto;
-import com.taskmanagement.task_management.dto.UserResponseDto;
+import com.taskmanagement.task_management.dto.request.ProjectRequestDto;
+import com.taskmanagement.task_management.dto.request.TeamsRequestDto;
+import com.taskmanagement.task_management.dto.request.UserDto;
+import com.taskmanagement.task_management.dto.response.ProjectResponseDto;
+import com.taskmanagement.task_management.dto.response.UserResponseDto;
 import com.taskmanagement.task_management.entity.Project;
 import com.taskmanagement.task_management.entity.Team;
 import com.taskmanagement.task_management.entity.User;
@@ -59,5 +60,18 @@ public class RequestResponseMapper {
         if(teamsRequestDto.getDescription()!=null && !teamsRequestDto.getDescription().isEmpty()) {
             team.setDescription(teamsRequestDto.getDescription());
         }
+    }
+
+    public static ProjectResponseDto entityToDto(Project project) {
+        ProjectResponseDto projectResponseDto = new ProjectResponseDto();
+
+        projectResponseDto.setProjectId(project.getId());
+        projectResponseDto.setProjectName(project.getName());
+        projectResponseDto.setProjectDescription(project.getDescription());
+        projectResponseDto.setProjectStatus(project.getStatus().toString());
+        projectResponseDto.setProjectStartDate(project.getStartDate());
+        projectResponseDto.setProjectEndDate(project.getEndDate());
+
+        return projectResponseDto;
     }
 }

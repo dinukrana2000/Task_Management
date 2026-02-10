@@ -56,7 +56,7 @@ public class Task {
     @Column(name = "created_at")
     private LocalDateTime createdAt=LocalDateTime.now();
 
-    @OneToMany(mappedBy = "task",cascade = CascadeType.ALL)
+    @OneToMany(mappedBy = "task",cascade = CascadeType.ALL,fetch = FetchType.LAZY)
     private Set<Comment> comments=new HashSet<>();
 
 

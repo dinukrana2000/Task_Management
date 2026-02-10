@@ -1,4 +1,4 @@
-package com.taskmanagement.task_management.dto;
+package com.taskmanagement.task_management.dto.request;
 
 import com.taskmanagement.task_management.annotation.ValueOfEnum;
 import com.taskmanagement.task_management.validator.group.GetValidator;

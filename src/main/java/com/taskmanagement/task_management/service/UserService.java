@@ -1,7 +1,7 @@
 package com.taskmanagement.task_management.service;
 
-import com.taskmanagement.task_management.dto.UserDto;
-import com.taskmanagement.task_management.dto.UserProfileRequestDto;
+import com.taskmanagement.task_management.dto.request.UserDto;
+import com.taskmanagement.task_management.dto.request.UserProfileRequestDto;
 import org.springframework.http.ResponseEntity;
 
 public interface UserService {

@@ -1,7 +1,7 @@
 {
   "info": {
-    "_postman_id": "6899937a-667a-47dc-a409-9458782886dd",
-    "name": "Task Management API",
+    "_postman_id": "c4d4683e-11cc-4172-a406-0b752b9ebcd0",
+    "name": "Task Management API Copy",
     "description": "User signup, login, and JWT-based authentication",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "31398883"
@@ -32,7 +32,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"email\": \"p6t@ajhfetznW3V.Im\",\n  \"userId\": 3800,\n  \"pageNumber\": 4870,\n  \"pageSize\": 9806,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
+                      "raw": "{\n  \"email\": \"s@c4x9ag5B.oBe\",\n  \"userId\": 3948,\n  \"pageNumber\": 8092,\n  \"pageSize\": 101,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -69,7 +69,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"email\": \"p6t@ajhfetznW3V.Im\",\n  \"userId\": 3800,\n  \"pageNumber\": 4870,\n  \"pageSize\": 9806,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
+                          "raw": "{\n  \"email\": \"s@c4x9ag5B.oBe\",\n  \"userId\": 3948,\n  \"pageNumber\": 8092,\n  \"pageSize\": 101,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -119,7 +119,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"email\": \"p6t@ajhfetznW3V.Im\",\n  \"userId\": 3800,\n  \"pageNumber\": 4870,\n  \"pageSize\": 9806,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
+                      "raw": "{\n  \"email\": \"s@c4x9ag5B.oBe\",\n  \"userId\": 3948,\n  \"pageNumber\": 8092,\n  \"pageSize\": 101,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -156,7 +156,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"email\": \"p6t@ajhfetznW3V.Im\",\n  \"userId\": 3800,\n  \"pageNumber\": 4870,\n  \"pageSize\": 9806,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
+                          "raw": "{\n  \"email\": \"s@c4x9ag5B.oBe\",\n  \"userId\": 3948,\n  \"pageNumber\": 8092,\n  \"pageSize\": 101,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -206,7 +206,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"email\": \"p6t@ajhfetznW3V.Im\",\n  \"userId\": 3800,\n  \"pageNumber\": 4870,\n  \"pageSize\": 9806,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
+                      "raw": "{\n  \"email\": \"s@c4x9ag5B.oBe\",\n  \"userId\": 3948,\n  \"pageNumber\": 8092,\n  \"pageSize\": 101,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -243,7 +243,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"email\": \"p6t@ajhfetznW3V.Im\",\n  \"userId\": 3800,\n  \"pageNumber\": 4870,\n  \"pageSize\": 9806,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
+                          "raw": "{\n  \"email\": \"s@c4x9ag5B.oBe\",\n  \"userId\": 3948,\n  \"pageNumber\": 8092,\n  \"pageSize\": 101,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -303,7 +303,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"confirmPassword\": \"string\",\n  \"email\": \"+z9SD80@doZ4NLb2JGt.BW\",\n  \"password\": \"string\",\n  \"username\": \"string\",\n  \"role\": \"string\"\n}",
+                      "raw": "{\n  \"confirmPassword\": \"string\",\n  \"email\": \"H4klZ@7K-F0E.Kt\",\n  \"password\": \"string\",\n  \"username\": \"string\",\n  \"role\": \"string\"\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -340,7 +340,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"confirmPassword\": \"string\",\n  \"email\": \"+z9SD80@doZ4NLb2JGt.BW\",\n  \"password\": \"string\",\n  \"username\": \"string\",\n  \"role\": \"string\"\n}",
+                          "raw": "{\n  \"confirmPassword\": \"string\",\n  \"email\": \"H4klZ@7K-F0E.Kt\",\n  \"password\": \"string\",\n  \"username\": \"string\",\n  \"role\": \"string\"\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -546,7 +546,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "{\n  \"email\": \"p6t@ajhfetznW3V.Im\",\n  \"userId\": 3800,\n  \"pageNumber\": 4870,\n  \"pageSize\": 9806,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
+                      "raw": "{\n  \"email\": \"s@c4x9ag5B.oBe\",\n  \"userId\": 3948,\n  \"pageNumber\": 8092,\n  \"pageSize\": 101,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
                       "options": {
                         "raw": {
                           "headerFamily": "json",
@@ -583,7 +583,7 @@
                         ],
                         "body": {
                           "mode": "raw",
-                          "raw": "{\n  \"email\": \"p6t@ajhfetznW3V.Im\",\n  \"userId\": 3800,\n  \"pageNumber\": 4870,\n  \"pageSize\": 9806,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
+                          "raw": "{\n  \"email\": \"s@c4x9ag5B.oBe\",\n  \"userId\": 3948,\n  \"pageNumber\": 8092,\n  \"pageSize\": 101,\n  \"sortDirection\": \"string\",\n  \"role\": \"string\",\n  \"sortColumn\": \"string\",\n  \"userProfileSearchDto\": {\n    \"username\": \"string\",\n    \"email\": \"string\"\n  }\n}",
                           "options": {
                             "raw": {
                               "headerFamily": "json",
@@ -616,6 +616,389 @@
                       "body": "{}"
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "team",
+          "item": [
+            {
+              "name": "create New Team",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"teamName\": \"string\",\n  \"pageNumber\": 5514,\n  \"pageSize\": 6425,\n  \"sortDirection\": \"string\",\n  \"description\": \"strin\"\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/v1/team",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "team"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Created",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"teamName\": \"string\",\n  \"pageNumber\": 5514,\n  \"pageSize\": 6425,\n  \"sortDirection\": \"string\",\n  \"description\": \"strin\"\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/v1/team",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "v1",
+                        "team"
+                      ]
+                    }
+                  },
+                  "status": "Created",
+                  "code": 201,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "project",
+          "item": [
+            {
+              "name": "{projectName}",
+              "item": [
+                {
+                  "name": "teams",
+                  "item": [
+                    {
+                      "name": "assign Teams To Project",
+                      "request": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"projectName\": \"string\",\n  \"pageNumber\": 8747,\n  \"pageSize\": 9544,\n  \"sortDirection\": \"string\",\n  \"description\": \"string\",\n  \"status\": \"string\",\n  \"startDate\": \"1961-09-29\",\n  \"endDate\": \"2014-07-25\",\n  \"teamIds\": [\n    4000,\n    5742\n  ],\n  \"sortColumn\": \"string\",\n  \"projectSearchDto\": {\n    \"projectName\": \"string\",\n    \"description\": \"string\",\n    \"projectStatus\": \"string\"\n  }\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/v1/project/:projectName/teams",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "v1",
+                            "project",
+                            ":projectName",
+                            "teams"
+                          ],
+                          "variable": [
+                            {
+                              "key": "projectName",
+                              "value": "string"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "OK",
+                          "originalRequest": {
+                            "method": "POST",
+                            "header": [
+                              {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                              },
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              }
+                            ],
+                            "body": {
+                              "mode": "raw",
+                              "raw": "{\n  \"projectName\": \"string\",\n  \"pageNumber\": 8747,\n  \"pageSize\": 9544,\n  \"sortDirection\": \"string\",\n  \"description\": \"string\",\n  \"status\": \"string\",\n  \"startDate\": \"1961-09-29\",\n  \"endDate\": \"2014-07-25\",\n  \"teamIds\": [\n    4000,\n    5742\n  ],\n  \"sortColumn\": \"string\",\n  \"projectSearchDto\": {\n    \"projectName\": \"string\",\n    \"description\": \"string\",\n    \"projectStatus\": \"string\"\n  }\n}",
+                              "options": {
+                                "raw": {
+                                  "headerFamily": "json",
+                                  "language": "json"
+                                }
+                              }
+                            },
+                            "url": {
+                              "raw": "{{baseUrl}}/v1/project/:projectName/teams",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "v1",
+                                "project",
+                                ":projectName",
+                                "teams"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "projectName",
+                                  "value": "string"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "text",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "*/*"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "{}"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "getAll",
+              "item": [
+                {
+                  "name": "get All Projects",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"projectName\": \"string\",\n  \"pageNumber\": 8747,\n  \"pageSize\": 9544,\n  \"sortDirection\": \"string\",\n  \"description\": \"string\",\n  \"status\": \"string\",\n  \"startDate\": \"1961-09-29\",\n  \"endDate\": \"2014-07-25\",\n  \"teamIds\": [\n    4000,\n    5742\n  ],\n  \"sortColumn\": \"string\",\n  \"projectSearchDto\": {\n    \"projectName\": \"string\",\n    \"description\": \"string\",\n    \"projectStatus\": \"string\"\n  }\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/v1/project/getAll",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "v1",
+                        "project",
+                        "getAll"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"projectName\": \"string\",\n  \"pageNumber\": 8747,\n  \"pageSize\": 9544,\n  \"sortDirection\": \"string\",\n  \"description\": \"string\",\n  \"status\": \"string\",\n  \"startDate\": \"1961-09-29\",\n  \"endDate\": \"2014-07-25\",\n  \"teamIds\": [\n    4000,\n    5742\n  ],\n  \"sortColumn\": \"string\",\n  \"projectSearchDto\": {\n    \"projectName\": \"string\",\n    \"description\": \"string\",\n    \"projectStatus\": \"string\"\n  }\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/v1/project/getAll",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "v1",
+                            "project",
+                            "getAll"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{}"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "create New Project",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"projectName\": \"string\",\n  \"pageNumber\": 8747,\n  \"pageSize\": 9544,\n  \"sortDirection\": \"string\",\n  \"description\": \"string\",\n  \"status\": \"string\",\n  \"startDate\": \"1961-09-29\",\n  \"endDate\": \"2014-07-25\",\n  \"teamIds\": [\n    4000,\n    5742\n  ],\n  \"sortColumn\": \"string\",\n  \"projectSearchDto\": {\n    \"projectName\": \"string\",\n    \"description\": \"string\",\n    \"projectStatus\": \"string\"\n  }\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/v1/project",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "v1",
+                    "project"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Created",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"projectName\": \"string\",\n  \"pageNumber\": 8747,\n  \"pageSize\": 9544,\n  \"sortDirection\": \"string\",\n  \"description\": \"string\",\n  \"status\": \"string\",\n  \"startDate\": \"1961-09-29\",\n  \"endDate\": \"2014-07-25\",\n  \"teamIds\": [\n    4000,\n    5742\n  ],\n  \"sortColumn\": \"string\",\n  \"projectSearchDto\": {\n    \"projectName\": \"string\",\n    \"description\": \"string\",\n    \"projectStatus\": \"string\"\n  }\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/v1/project",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "v1",
+                        "project"
+                      ]
+                    }
+                  },
+                  "status": "Created",
+                  "code": 201,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{}"
                 }
               ]
             }

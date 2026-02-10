@@ -95,6 +95,85 @@ paths:
             '*/*':
               schema:
                 type: object
+  /v1/team:
+    post:
+      tags:
+        - team-controller
+      operationId: createNewTeam
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/TeamsRequestDto"
+        required: true
+      responses:
+        "201":
+          description: Created
+          content:
+            '*/*':
+              schema:
+                type: object
+  /v1/project:
+    post:
+      tags:
+        - project-controller
+      operationId: createNewProject
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ProjectRequestDto"
+        required: true
+      responses:
+        "201":
+          description: Created
+          content:
+            '*/*':
+              schema:
+                type: object
+  /v1/project/{projectName}/teams:
+    post:
+      tags:
+        - project-controller
+      operationId: assignTeamsToProject
+      parameters:
+        - name: projectName
+          in: path
+          required: true
+          schema:
+            type: string
+            minLength: 1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ProjectRequestDto"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /v1/project/getAll:
+    post:
+      tags:
+        - project-controller
+      operationId: getAllProjects
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ProjectRequestDto"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
   /v1/user/profile:
     get:
       tags:
@@ -182,7 +261,7 @@ components:
         role:
           type: string
           maxLength: 50
-          minLength: 3
+          minLength: 2
       required:
         - confirmPassword
         - email
@@ -202,3 +281,70 @@ components:
       required:
         - password
         - username
+    TeamsRequestDto:
+      type: object
+      properties:
+        pageNumber:
+          type: integer
+          format: int32
+        pageSize:
+          type: integer
+          format: int32
+        sortDirection:
+          type: string
+        teamName:
+          type: string
+          maxLength: 100
+          minLength: 3
+        description:
+          type: string
+          maxLength: 255
+          minLength: 0
+      required:
+        - teamName
+    ProjectRequestDto:
+      type: object
+      properties:
+        pageNumber:
+          type: integer
+          format: int32
+        pageSize:
+          type: integer
+          format: int32
+        sortDirection:
+          type: string
+        projectName:
+          type: string
+          maxLength: 100
+          minLength: 3
+        description:
+          type: string
+          maxLength: 2147483647
+          minLength: 3
+        status:
+          type: string
+        startDate:
+          type: string
+          format: date
+        endDate:
+          type: string
+          format: date
+        teamIds:
+          type: array
+          items:
+            type: integer
+        sortColumn:
+          type: string
+        projectSearchDto:
+          $ref: "#/components/schemas/ProjectSearchDto"
+      required:
+        - projectName
+    ProjectSearchDto:
+      type: object
+      properties:
+        projectName:
+          type: string
+        description:
+          type: string
+        projectStatus:
+          type: string

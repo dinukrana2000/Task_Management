@@ -1,8 +1,8 @@
 package com.taskmanagement.task_management.service.impl;
 
-import com.taskmanagement.task_management.dto.UserDto;
-import com.taskmanagement.task_management.dto.UserProfileRequestDto;
-import com.taskmanagement.task_management.dto.UserResponseDto;
+import com.taskmanagement.task_management.dto.request.UserDto;
+import com.taskmanagement.task_management.dto.request.UserProfileRequestDto;
+import com.taskmanagement.task_management.dto.response.UserResponseDto;
 import com.taskmanagement.task_management.entity.User;
 import com.taskmanagement.task_management.exception.CustomExceptions;
 import com.taskmanagement.task_management.mapper.ResponseGenerator;

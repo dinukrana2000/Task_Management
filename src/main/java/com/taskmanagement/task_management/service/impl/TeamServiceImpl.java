@@ -1,6 +1,6 @@
 package com.taskmanagement.task_management.service.impl;
 
-import com.taskmanagement.task_management.dto.TeamsRequestDto;
+import com.taskmanagement.task_management.dto.request.TeamsRequestDto;
 import com.taskmanagement.task_management.entity.Team;
 import com.taskmanagement.task_management.exception.CustomExceptions;
 import com.taskmanagement.task_management.mapper.RequestResponseMapper;

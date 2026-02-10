@@ -1,6 +1,6 @@
 package com.taskmanagement.task_management.controller;
 
-import com.taskmanagement.task_management.dto.TeamsRequestDto;
+import com.taskmanagement.task_management.dto.request.TeamsRequestDto;
 import com.taskmanagement.task_management.service.TeamService;
 import com.taskmanagement.task_management.validator.group.InsertValidator;
 import lombok.RequiredArgsConstructor;

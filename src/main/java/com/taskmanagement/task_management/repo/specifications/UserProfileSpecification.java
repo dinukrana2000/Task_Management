@@ -1,6 +1,6 @@
 package com.taskmanagement.task_management.repo.specifications;
 
-import com.taskmanagement.task_management.dto.UserProfileSearchDto;
+import com.taskmanagement.task_management.dto.request.UserProfileSearchDto;
 import com.taskmanagement.task_management.entity.User;
 import com.taskmanagement.task_management.entity.User_;
 import com.taskmanagement.task_management.utills.Role;

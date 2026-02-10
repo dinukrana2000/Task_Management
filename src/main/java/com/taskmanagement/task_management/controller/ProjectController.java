@@ -1,8 +1,9 @@
 package com.taskmanagement.task_management.controller;
 
-import com.taskmanagement.task_management.dto.ProjectRequestDto;
+import com.taskmanagement.task_management.dto.request.ProjectRequestDto;
 import com.taskmanagement.task_management.service.ProjectService;
 import com.taskmanagement.task_management.validator.group.AssignValidator;
+import com.taskmanagement.task_management.validator.group.GetValidator;
 import com.taskmanagement.task_management.validator.group.InsertValidator;
 import jakarta.validation.constraints.NotBlank;
 import lombok.RequiredArgsConstructor;
@@ -34,8 +35,8 @@ public class ProjectController {
      */
     @PostMapping(value = "project")
     @ResponseStatus(HttpStatus.CREATED)
-    @CrossOrigin(origins = "*")
     @PreAuthorize("hasAnyRole('ADMIN', 'PM')")
+    @CrossOrigin(origins = "*")
     public ResponseEntity<Object> createNewProject(
             @Validated({InsertValidator.class})
             @RequestBody ProjectRequestDto projectRequestDto)
@@ -52,13 +53,31 @@ public class ProjectController {
 
     @PostMapping(value = "project/{projectName}/teams")
     @ResponseStatus(HttpStatus.OK)
-    @CrossOrigin(origins = "*")
     @PreAuthorize("hasAnyRole('ADMIN', 'PM')")
+    @CrossOrigin(origins = "*")
     public ResponseEntity<Object> assignTeamsToProject(
             @Validated({AssignValidator.class})
             @RequestBody ProjectRequestDto teamAssignRequestDto,@PathVariable @NotBlank String projectName)
     {
         return projectService.assignTeams(teamAssignRequestDto,projectName);
+    }
+
+    /**
+     * This Api is used to list down all the projects with their details but only access for PM and Admin roles
+     * Pagination, sorting ,searching include required  fields in request Body
+     * @param projectRequestDto request Body with GetValidator validation
+     * @return fetch all the details according to the request
+     */
+    @PostMapping(value = "project/getAll")
+    @ResponseStatus(HttpStatus.OK)
+    @PreAuthorize("hasAnyRole('ADMIN', 'PM')")
+    @CrossOrigin(origins = "*")
+    public ResponseEntity<Object> getAllProjects(
+            @Validated({GetValidator.class})
+            @RequestBody ProjectRequestDto projectRequestDto
+    )
+    {
+        return projectService.getAllProjectList(projectRequestDto);
     }
 
 }

@@ -1,9 +1,12 @@
-package com.taskmanagement.task_management.dto;
+package com.taskmanagement.task_management.dto.request;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import com.taskmanagement.task_management.annotation.ValueOfEnum;
+import com.taskmanagement.task_management.utills.ProjectListSortType;
 import com.taskmanagement.task_management.utills.ProjectStatus;
 import com.taskmanagement.task_management.validator.group.AssignValidator;
+import com.taskmanagement.task_management.validator.group.GetValidator;
 import com.taskmanagement.task_management.validator.group.InsertValidator;
 import jakarta.validation.constraints.*;
 import lombok.AllArgsConstructor;
@@ -42,5 +45,14 @@ public class ProjectRequestDto extends CommonRequestDto {
     @NotEmpty(message = "teamIds list cannot be empty", groups = {AssignValidator.class})
     private List<@NotNull(message = "teamId cannot be null") @Positive(message = "teamId must be a positive number")
             BigInteger> teamIds;
+
+
+    @ValueOfEnum(enumClass = ProjectListSortType.class,
+            message = "invalid column for sorting",groups = {GetValidator.class})
+    private String sortColumn;
+
+    @JsonProperty
+    private ProjectSearchDto projectSearchDto;
+
 
 }

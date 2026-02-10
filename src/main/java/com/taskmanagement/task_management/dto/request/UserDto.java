@@ -1,4 +1,4 @@
-package com.taskmanagement.task_management.dto;
+package com.taskmanagement.task_management.dto.request;
 
 import jakarta.validation.constraints.*;
 import lombok.AllArgsConstructor;

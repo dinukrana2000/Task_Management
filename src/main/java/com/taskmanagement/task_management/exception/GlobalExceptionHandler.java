@@ -1,6 +1,6 @@
 package com.taskmanagement.task_management.exception;
 
-import com.taskmanagement.task_management.dto.ErrDetailsDTO;
+import com.taskmanagement.task_management.dto.response.ErrDetailsDTO;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.HttpStatusCode;

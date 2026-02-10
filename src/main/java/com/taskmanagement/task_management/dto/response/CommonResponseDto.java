@@ -1,4 +1,4 @@
-package com.taskmanagement.task_management.dto;
+package com.taskmanagement.task_management.dto.response;
 
 import lombok.Data;
 

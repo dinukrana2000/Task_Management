@@ -50,7 +50,7 @@ public class Project {
     private Set<Team> teams=new HashSet<>();
 
     //one project has many tasks
-    @OneToMany(mappedBy = "project",cascade = CascadeType.ALL,fetch = FetchType.EAGER)
+    @OneToMany(mappedBy = "project",cascade = CascadeType.ALL,fetch = FetchType.LAZY)
     private Set<Task> tasks=new HashSet<>();
 
 }

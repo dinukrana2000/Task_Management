@@ -1,7 +1,7 @@
 package com.taskmanagement.task_management.mapper;
 
-import com.taskmanagement.task_management.dto.CommonErrorResponseDto;
-import com.taskmanagement.task_management.dto.CommonResponseDto;
+import com.taskmanagement.task_management.dto.response.CommonErrorResponseDto;
+import com.taskmanagement.task_management.dto.response.CommonResponseDto;
 import org.springframework.context.MessageSource;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

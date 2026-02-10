@@ -1,8 +1,8 @@
 package com.taskmanagement.task_management.controller;
 
-import com.taskmanagement.task_management.dto.LoginRequestDto;
-import com.taskmanagement.task_management.dto.UserDto;
-import com.taskmanagement.task_management.dto.UserProfileRequestDto;
+import com.taskmanagement.task_management.dto.request.LoginRequestDto;
+import com.taskmanagement.task_management.dto.request.UserDto;
+import com.taskmanagement.task_management.dto.request.UserProfileRequestDto;
 import com.taskmanagement.task_management.service.UserService;
 import com.taskmanagement.task_management.validator.group.DeleteValidator;
 import com.taskmanagement.task_management.validator.group.GetValidator;
@@ -118,6 +118,12 @@ public class UserController {
     {
         return userService.adminUpdateUserProfiles(userProfileRequestDto);
     }
+
+    /**
+     * This Api uses by admins to delete other user profiles
+     * @param userProfileRequestDto request body pass the id
+     * @return success message with code
+     */
 
     @DeleteMapping(value = "admin/profile")
     @ResponseStatus(HttpStatus.OK)
